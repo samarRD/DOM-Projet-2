@@ -1,0 +1,44 @@
+/* Style de base */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Boîte dont la couleur changera */
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: #3498db; /* couleur par défaut */
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+/* Bouton */
+#change-color-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #2ecc71;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#change-color-btn:hover {
+  background-color: #27ae60;
+}
